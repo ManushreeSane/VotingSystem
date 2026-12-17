@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Voting System</title>
+    <link rel="stylesheet" href="vote.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Online Voting System</h1>
+        <p>Select your favourite candidate:</p>
+
+        <div class="candidate">
+            <h3>Candidate 1 - Rahul</h3>
+            <button onclick="vote('Rahul')">Vote</button>
+            <p id="Rahul">Votes: 0</p>
+        </div>
+
+        <div class="candidate">
+            <h3>Candidate 2 - Priya</h3>
+            <button onclick="vote('Priya')">Vote</button>
+            <p id="Priya">Votes: 0</p>
+        </div>
+
+        <div class="candidate">
+            <h3>Candidate 3 - Amit</h3>
+            <button onclick="vote('Amit')">Vote</button>
+            <p id="Amit">Votes: 0</p>
+        </div>
+
+        <h2>Voting Results</h2>
+        <button onclick="showResult()">Show Results</button>
+        <h3 id="result"></h3>
+    </div>
+
+    <script src="Voting.js"></script>
+</body>
+</html>
